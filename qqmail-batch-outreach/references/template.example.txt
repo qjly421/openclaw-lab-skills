@@ -1,0 +1,10 @@
+{salutation}
+
+I hope this email finds you well. My name is Jinyue Zhang, an undergraduate student majoring in Measurement and Control Technology and Instrumentation at Northeast Electric Power University. I am writing to express my strong interest in applying for a master's position under your supervision.
+
+I am particularly interested in your research on {topic}. I would be very grateful for an opportunity to discuss whether my profile matches your current projects.
+
+I have attached my CV for your review. Thank you very much for your time and consideration.
+
+Best regards,
+Jinyue Zhang
