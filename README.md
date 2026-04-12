@@ -21,6 +21,15 @@ Send personalized batch outreach emails via QQ Mail with optional attachments.
 - Preview-first workflow before actual send
 - Privacy-safe logging (masked recipient addresses)
 
+### 3) `research-figure-to-editable-ppt`
+Turn structured research figures into editable PowerPoint slides.
+
+**Main features**
+- Synthetic transformer-style public sample generation
+- OCR-assisted reconstruction workflow
+- Editable PPT output with PPT-native shapes
+- Public-safe example packaging for demos and repo sharing
+
 ---
 
 ## Quick Start
